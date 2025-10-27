@@ -1,0 +1,45 @@
+# Logs
+*.log
+tunnel.log
+tunnel_monitor.log
+download.log
+
+# Downloads
+downloads/
+*.zip
+*.mp4
+*.mkv
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# SSH keys (keep these private!)
+*.pem
+id_rsa
+id_ed25519
+*.key
+
+# Personal config
+authorized_keys
+test_urls.csv
+
